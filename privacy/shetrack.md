@@ -6,9 +6,11 @@ permalink: /privacy/shetrack/
 
 # Privacy Policy for SheTrack
 
-**Last Updated: October 29, 2026**
+[Current SheTrack privacy policy for iOS and Android on the official Solunira website](https://solunira.com/privacy/shetrack)
 
-SheTrack (also named FemCare or 优思女) is provided by Duan Chenyang. This policy describes the app's current data handling. No SheTrack account is required.
+**Last Updated: December 17, 2026**
+
+SheTrack is also known as FemCare or 优思女. The iOS app is provided by Duan Chenyang. The Android app is distributed by Solunira LLC. This policy describes the app's current data handling. No SheTrack account is required.
 
 ## Your health records
 
@@ -22,21 +24,13 @@ If you enable Apple Health integration and grant permission, the app reads or wr
 
 ## Limited product analytics
 
-The app sends limited product-interaction events to a developer-operated analytics service hosted on Cloudflare. This helps us understand onboarding, feature discovery, permission flows, paywall presentation, and purchase or restore outcomes, and improve reliability and the product experience.
+Starting with version 2026.12.17, SheTrack offers limited product analytics to improve setup, subscription offers, purchases and restores. The setting may be on by default where permitted. Where the app asks for your permission, reporting begins only after you agree. An existing choice to turn reporting off is respected. You can turn off Share app usage in Settings at any time. Turning it off stops new reporting and removes unsent events from this device. It does not recall transmissions already in progress or erase statistics already received. The features you can use do not depend on this choice.
 
-Events can include:
+The app sends app opens, setup page numbers, setup completion or deferral, upgrade impressions and taps, demo views, paywall activity, plan selection, and general purchase or restore outcomes and errors. Events include the UTC day, platform, app version and build, a random event ID for deduplication, and where relevant a temporary purchase-flow ID stored as a hash. We do not send health actions, reminders or their settings, medication names, cycle information, symptoms, notes, reports, account or persistent device identifiers to the analytics service. We do not use analytics for advertising or cross-app tracking.
 
-- an event name and occurrence time;
-- the app version and build, platform, and language/locale;
-- fixed categorical values such as a feature or screen name, onboarding step, permission result, selected subscription plan, theme name, experiment variant, purchase/restore result, or a general error code;
-- a random identifier for the event, used to prevent duplicate counting;
-- for a single paywall journey, a temporary random flow identifier, stored by the backend as a hash to connect steps in that journey.
+The developer operates the service on Cloudflare. Requests use HTTPS. Network providers process connection information. The event database records receipt time but does not retain IP addresses or User-Agent strings. The device can queue up to 500 events. Raw events are scheduled for deletion after 30 days. Aggregate daily counts may be retained longer.
 
-The analytics client does not send your health records, pill or medication names, cycle dates, bleeding, symptoms, mood, intimacy records, notes, free-form text, name, email, account identifier, advertising identifier, or persistent device/user identifier. It does not use analytics events to create advertising profiles or track you across other companies' apps or websites.
-
-Network providers necessarily process connection information to deliver requests. The analytics application does not store request IP addresses or User-Agent strings in its event database. Cloudflare provides the hosting and network infrastructure.
-
-Unsent events may be queued on your device, with a limit of 500 events. Failed reporting does not prevent you from using the app. The analytics backend is configured to clean up raw events older than 30 days on a scheduled basis; anonymous daily aggregates may be retained longer. The current app does not provide a separate in-app analytics switch. Uninstalling the app stops future reporting from that installation.
+iOS reporting is disabled when the device region or App Store storefront is mainland China, or the region or storefront cannot be verified. Older versions may collect additional product-interaction categories including permission results, feature names, locale and event times and may lack an in-app switch.
 
 ## Purchases
 
